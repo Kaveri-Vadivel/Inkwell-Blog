@@ -13,8 +13,7 @@ import Login from "./components/Login";
 import Register from "./components/Register";
 
 import "./App.css";
-
-const API_URL = "http://localhost:5000/posts";
+import API_URL from "./config";
 
 function App() {
 
@@ -45,7 +44,7 @@ function App() {
     try {
       setError("");
 
-      const res = await axios.get(API_URL);
+      const res = await axios.get(`${API_URL}/posts`);
 
       const sortedPosts = res.data.sort(
         (a, b) => new Date(b.createdAt) - new Date(a.createdAt)

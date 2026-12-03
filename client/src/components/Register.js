@@ -1,5 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
+import API_URL from "../config";
 
 function Register({ onSwitch, onBack }) {
   const [form, setForm] = useState({
@@ -40,7 +41,7 @@ function Register({ onSwitch, onBack }) {
 
     try {
       await axios.post(
-        "http://localhost:5000/auth/register",
+        `${API_URL}/auth/register`,
         {
           username: form.username,
           email: form.email,

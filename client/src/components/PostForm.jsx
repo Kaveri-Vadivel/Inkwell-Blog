@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
-
-const API_URL = "http://localhost:5000/posts";
+import API_URL from "../config";
 
 const initialForm = {
   title: "",
@@ -66,7 +65,7 @@ function PostForm({
       if (form._id) {
 
         await axios.put(
-          `${API_URL}/${form._id}`,
+          `${API_URL}/posts/${form._id}`,
           form,
           config
         );
@@ -76,7 +75,7 @@ function PostForm({
       } else {
 
         await axios.post(
-          API_URL,
+          `${API_URL}/posts`,
           form,
           config
         );

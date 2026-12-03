@@ -1,5 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
+import API_URL from "../config";
 
 function Login({ onLogin, onSwitch, onBack }) {
   const [form, setForm] = useState({
@@ -25,7 +26,7 @@ function Login({ onLogin, onSwitch, onBack }) {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/auth/login",
+        `${API_URL}/auth/login`,
         form
       );
 

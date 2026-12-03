@@ -1,7 +1,6 @@
 import { useState } from "react";
 import axios from "axios";
-
-const API_URL = "http://localhost:5000/posts";
+import API_URL from "../config";
 
 function PostItem({
   post,
@@ -35,7 +34,7 @@ function PostItem({
       const token = localStorage.getItem("token");
 
       await axios.delete(
-        `${API_URL}/${post._id}`,
+        `${API_URL}/posts/${post._id}`,
         {
           headers: {
             Authorization: `Bearer ${token}`
