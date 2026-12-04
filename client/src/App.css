@@ -832,9 +832,7 @@
 .footer {
   background: #193d30;
   color: white;
-
   text-align: center;
-
   padding: 45px 20px;
 }
 
@@ -843,7 +841,6 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-
   font-size: 23px;
   font-weight: 700;
 }
@@ -864,6 +861,7 @@
   color: #91a899;
   font-size: 11px;
   margin-top: 25px;
+  line-height: 1.6;
 }
 
 /* ==============================

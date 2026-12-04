@@ -401,7 +401,7 @@ function App() {
         <p>A little space for big ideas.</p>
 
         <span className="footer-copy">
-          © {new Date().getFullYear()} Inkwell. Made for storytellers.
+          © {new Date().getFullYear()} Inkwell. All Rights Reserved. Developed by Kaveri V.
         </span>
 
       </footer>
